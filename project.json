@@ -1,0 +1,17 @@
+{
+  "number": 17,
+  "name": "bengali-scholarship-forecast",
+  "title": "Bengali Scholarship Forecast",
+  "niche": "localized scholarship discovery for Bengali applicants",
+  "target_user": "students",
+  "primary_skill": "multilingual search",
+  "secondary_skills": "Forecast, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "fit a reproducible baseline trend to historical records for localized scholarship discovery for Bengali applicants.",
+  "input_data": "time-indexed records",
+  "expected_output": "forecast table and error metrics",
+  "uniqueness": "Domain bengali-scholarship addresses localized scholarship discovery for Bengali applicants; workflow forecast uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 2,
+  "workflow_index": 7
+}
